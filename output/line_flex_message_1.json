@@ -83,7 +83,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-0.36%",
+                      "text": "-0.04%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -103,7 +103,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "4681円",
+                      "text": "4679円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -123,7 +123,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "29.8%(06:18時点)",
+                      "text": "29.7%(04:58時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -143,7 +143,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "5149円(+10%)",
+                      "text": "5147円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -163,7 +163,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "4541円(-3%)",
+                      "text": "4539円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
