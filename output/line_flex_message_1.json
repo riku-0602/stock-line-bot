@@ -8,6 +8,197 @@
         "type": "bubble",
         "hero": {
           "type": "image",
+          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/6619.png",
+          "size": "full",
+          "aspectRatio": "20:13",
+          "aspectMode": "cover"
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "ダブル・スコープ (6619)",
+              "weight": "bold",
+              "size": "md",
+              "wrap": true
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "margin": "md",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "業種",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "電気機器",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "時価総額",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "不明",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "値下がり率",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "-7.59%",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "現在株価",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "73円",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "反転確率",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "76.5%(10:03時点)",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "指値",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "80円(+10%)",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "逆指値",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "71円(-3%)",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "値下がり要因",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "特別損失の計上や業績予想の修正（下方修正）に伴う、業績悪化懸念などが考えられます。（41字）",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "hero": {
+          "type": "image",
           "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/4819.png",
           "size": "full",
           "aspectRatio": "20:13",
@@ -63,7 +254,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "823億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -83,7 +274,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-7.79%",
+                      "text": "-12.64%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -103,7 +294,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "1787円",
+                      "text": "1693円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -123,7 +314,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "67.8%(09:59時点)",
+                      "text": "69.8%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -143,7 +334,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "1966円(+10%)",
+                      "text": "1862円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -163,7 +354,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "1733円(-3%)",
+                      "text": "1642円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -183,7 +374,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "有価証券評価損の計上や第2四半期決算内容による業績懸念が影響した可能性があります。（40字）",
+                      "text": "有価証券評価損の計上や四半期決算の発表に伴う業績悪化懸念が影響した可能性があります。（42字）",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -254,7 +445,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "16656億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -274,7 +465,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-7.45%",
+                      "text": "-9.02%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -294,7 +485,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "1862円",
+                      "text": "1831円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -314,7 +505,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "62.1%(09:59時点)",
+                      "text": "68.3%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -334,7 +525,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "2049円(+10%)",
+                      "text": "2014円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -354,7 +545,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "1807円(-3%)",
+                      "text": "1776円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -374,7 +565,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "開示情報のみでは特定できませんが、業績予想の修正や決算内容が影響した可能性があります。（43字）",
+                      "text": "開示タイトルからは直接判別できませんが、業績予想の修正などが影響した可能性が考えられます。",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -390,7 +581,7 @@
         "type": "bubble",
         "hero": {
           "type": "image",
-          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/6787.png",
+          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/5706.png",
           "size": "full",
           "aspectRatio": "20:13",
           "aspectMode": "cover"
@@ -401,7 +592,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "メイコー (6787)",
+              "text": "三井金属 (5706)",
               "weight": "bold",
               "size": "md",
               "wrap": true
@@ -425,7 +616,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "電気機器",
+                      "text": "非鉄金属",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -445,7 +636,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "4672億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -465,7 +656,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-9.08%",
+                      "text": "-8.47%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -485,7 +676,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "9110円",
+                      "text": "1162円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -505,7 +696,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "60.7%(09:59時点)",
+                      "text": "64.4%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -525,7 +716,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "10021円(+10%)",
+                      "text": "1278円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -545,7 +736,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "8837円(-3%)",
+                      "text": "1127円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -565,7 +756,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "タイトルのみからは下落の直接的な要因は読み取れませんが、業績予想や配当の修正内容が影響した可能性が考えられます。",
+                      "text": "タイトルから直接の要因は特定できませんが、減配や業績悪化など決算関連が影響した可能性が考えられます。（46文字）",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -581,7 +772,7 @@
         "type": "bubble",
         "hero": {
           "type": "image",
-          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/6525.png",
+          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/3788.png",
           "size": "full",
           "aspectRatio": "20:13",
           "aspectMode": "cover"
@@ -592,198 +783,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ (6525)",
-              "weight": "bold",
-              "size": "md",
-              "wrap": true
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "margin": "md",
-              "spacing": "sm",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "業種",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "電気機器",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "時価総額",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "10992億円",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "値下がり率",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "-6.57%",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "現在株価",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "4708円",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "反転確率",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "60.1%(09:59時点)",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "指値",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "5179円(+10%)",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "逆指値",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "4567円(-3%)",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "値下がり要因",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "タイトルだけでは不明ですが、業績や配当予想の修正が嫌気された可能性があります。（39字）",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "type": "bubble",
-        "hero": {
-          "type": "image",
-          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/3994.png",
-          "size": "full",
-          "aspectRatio": "20:13",
-          "aspectMode": "cover"
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "contents": [
-            {
-              "type": "text",
-              "text": "マネーフォワード (3994)",
+              "text": "ＧＭＯグローバルサイン・ホールディングス (3788)",
               "weight": "bold",
               "size": "md",
               "wrap": true
@@ -827,7 +827,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "3236億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -847,7 +847,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-6.40%",
+                      "text": "-8.33%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -867,7 +867,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "5825円",
+                      "text": "2299円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -887,7 +887,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "56.1%(09:59時点)",
+                      "text": "59.3%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -907,7 +907,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "6408円(+10%)",
+                      "text": "2529円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -927,7 +927,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "5650円(-3%)",
+                      "text": "2230円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -947,7 +947,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "開示タイトルのみから直接的な要因の確定は困難ですが、業績予想の修正や決算内容が影響した可能性が考えられます。（48字）",
+                      "text": "業績の上方修正等があり、タイトルから値下がりの直接的な要因を読み取ることは困難です。",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1018,7 +1018,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "31004億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1038,7 +1038,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-7.47%",
+                      "text": "-8.43%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1058,7 +1058,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "5435円",
+                      "text": "5379円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1078,7 +1078,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "55.9%(09:59時点)",
+                      "text": "57.4%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1098,7 +1098,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "5979円(+10%)",
+                      "text": "5917円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1118,7 +1118,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "5272円(-3%)",
+                      "text": "5218円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1138,198 +1138,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "業績予想修正が市場の期待を下回った可能性や、大型設備投資に伴う費用負担増への懸念などが、値下がりの要因として考えられます。（63字）\n\nもう少し短く：\n業績予想修正の下振れや設備投資に伴う負担増への懸念などが、値下がりの要因となった可能性が考えられます。（49字）\n\nより40字に近く：\n業績予想修正の不振や大型設備投資への懸念などが、値下がりの要因となった可能性が考えられます。（44字）\n\nタイトルからは修正の正負が分からない点を入れるなら：\nタイトルのみでは不明ですが、業績予想の修正内容や設備投資の負担増が影響した可能性が考えられます。（46字）\n\nこれで調整：\nタイトルのみでは詳細不明ですが、業績予想の修正や大型投資への懸念が影響した可能性が考えられます。（46字）\n\nどちらが良いか。ユーザー指示：「直接的な関連が読み取れない場合は、その旨がわかるように書いてください。断定は避け、あくまで参考情報として提示する書き方にしてください。」\n\nタイトル一覧からは修正が上方か下方か分からないため：\n「タイトルのみでは詳細不明ですが、業績予想修正の内容や設備投資負担への懸念が影響した可能性があります。」（49字）\n\n40字程度：\n「タイトルのみでは明確でないものの、業績予想の修正や設備投資への懸念が影響した可能性があります。」（46字）\n\nこれにします。",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "type": "bubble",
-        "hero": {
-          "type": "image",
-          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/5801.png",
-          "size": "full",
-          "aspectRatio": "20:13",
-          "aspectMode": "cover"
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "contents": [
-            {
-              "type": "text",
-              "text": "古河電気工業 (5801)",
-              "weight": "bold",
-              "size": "md",
-              "wrap": true
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "margin": "md",
-              "spacing": "sm",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "業種",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "非鉄金属",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "時価総額",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "14003億円",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "値下がり率",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "-6.29%",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "現在株価",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "1989円",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "反転確率",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "55.5%(09:59時点)",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "指値",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "2188円(+10%)",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "逆指値",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "1929円(-3%)",
-                      "size": "sm",
-                      "flex": 3,
-                      "wrap": true
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "値下がり要因",
-                      "size": "sm",
-                      "color": "#aaaaaa",
-                      "flex": 2
-                    },
-                    {
-                      "type": "text",
-                      "text": "タイトルのみから直接的な要因を特定することは困難ですが、業績予想の修正内容などが影響した可能性があります。",
+                      "text": "開示タイトルのみでは詳細は不明ですが、業績予想の下方修正や設備投資に伴う費用負担増などが嫌気された可能性が考えられます。",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1400,7 +1209,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "141950億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1420,7 +1229,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-6.78%",
+                      "text": "-8.15%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1440,7 +1249,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "8880円",
+                      "text": "8750円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1460,7 +1269,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "55.3%(09:59時点)",
+                      "text": "56.1%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1480,7 +1289,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "9768円(+10%)",
+                      "text": "9625円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1500,7 +1309,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "8614円(-3%)",
+                      "text": "8488円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1520,7 +1329,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "開示情報のみで要因特定は困難ですが、中間決算の内容などが影響した可能性も考えられます。（43字）",
+                      "text": "適時開示情報のみでは直接的な値下がり要因は読み取れませんが、中間決算の内容などが影響した可能性も考えられます。（48字）",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1536,7 +1345,7 @@
         "type": "bubble",
         "hero": {
           "type": "image",
-          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/6027.png",
+          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/4475.png",
           "size": "full",
           "aspectRatio": "20:13",
           "aspectMode": "cover"
@@ -1547,7 +1356,198 @@
           "contents": [
             {
               "type": "text",
-              "text": "弁護士ドットコム (6027)",
+              "text": "ＨＥＮＮＧＥ (4475)",
+              "weight": "bold",
+              "size": "md",
+              "wrap": true
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "margin": "md",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "業種",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "情報・通信業",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "時価総額",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "不明",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "値下がり率",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "-9.44%",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "現在株価",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "2984円",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "反転確率",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "52.8%(10:03時点)",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "指値",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "3282円(+10%)",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "逆指値",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "2894円(-3%)",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "値下がり要因",
+                      "size": "sm",
+                      "color": "#aaaaaa",
+                      "flex": 2
+                    },
+                    {
+                      "type": "text",
+                      "text": "直接的な要因の特定は困難ですが、決算発表や増資による希薄化懸念等の影響が考えられます。",
+                      "size": "sm",
+                      "flex": 3,
+                      "wrap": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "hero": {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/446A.png",
+          "size": "full",
+          "aspectRatio": "20:13",
+          "aspectMode": "cover"
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "ノースサンド (446A)",
               "weight": "bold",
               "size": "md",
               "wrap": true
@@ -1591,7 +1591,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "836億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1611,7 +1611,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-6.38%",
+                      "text": "-8.78%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1631,7 +1631,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "3670円",
+                      "text": "2887円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1651,7 +1651,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "51.7%(09:59時点)",
+                      "text": "52.1%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1671,7 +1671,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "4037円(+10%)",
+                      "text": "3176円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1691,7 +1691,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "3560円(-3%)",
+                      "text": "2800円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1711,7 +1711,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "開示タイトルからは直接の要因を特定できませんが、自社株買いの終了や中間決算の内容が影響した可能性があります。（48字）",
+                      "text": "株式売出し発表に伴う需給悪化懸念や、決算発表内容などが影響した可能性があります。（40字）",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1727,7 +1727,7 @@
         "type": "bubble",
         "hero": {
           "type": "image",
-          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/6871.png",
+          "url": "https://raw.githubusercontent.com/riku-0602/stock-line-bot/main/charts/4180.png",
           "size": "full",
           "aspectRatio": "20:13",
           "aspectMode": "cover"
@@ -1738,7 +1738,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "日本マイクロニクス (6871)",
+              "text": "Ａｐｐｉｅｒ　Ｇｒｏｕｐ (4180)",
               "weight": "bold",
               "size": "md",
               "wrap": true
@@ -1762,7 +1762,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "電気機器",
+                      "text": "情報・通信業",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1782,7 +1782,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "3697億円",
+                      "text": "不明",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1802,7 +1802,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "-6.39%",
+                      "text": "-8.46%",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1822,7 +1822,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "9520円",
+                      "text": "1233円",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1842,7 +1842,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "49.8%(09:59時点)",
+                      "text": "50.6%(10:03時点)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1862,7 +1862,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "10472円(+10%)",
+                      "text": "1356円(+10%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1882,7 +1882,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "9234円(-3%)",
+                      "text": "1196円(-3%)",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
@@ -1902,7 +1902,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "タイトルのみでは具体的な内容は判別できませんが、業績や配当予想の修正などが嫌気された可能性が考えられます。（48字）\n\n（調整版：41字）\nタイトルのみでは不明ですが、業績や配当予想の修正内容が嫌気された可能性があります。",
+                      "text": "開示タイトルから直接の要因は読み取れませんが、業績予想の修正内容などが影響した可能性も考えられます。（46字）",
                       "size": "sm",
                       "flex": 3,
                       "wrap": true
